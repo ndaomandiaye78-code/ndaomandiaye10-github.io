@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Mon Portofolio</div>
+            <input type="checkbox" id="toggle-menu">
+            <label for="toggle-menu" class="hamburger"><i class="ri-menu-line"></i></label>
+            <ul>
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#timeline">Parcours</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="terminal">
+            <pre>
+<span class="keyword">const</span> <span class="variable">user</span> = {
+<span class="string">name</span>: <span class="string">"Mamadou Mandiaye Ndao"</span>;
+<span class="variable">"Etudiant</span>:<span class="variable">"en licence 1 informatique"</span>;
+ <span class="property"> À travers ce portfolio, je vous présente mes projets,<br> 
+     mes compétences techniques et mon évolution <br>
+     dans le domaine du développement web<br>
+</span>;}
+<a href="#projets" class="btn">voir mes projets</a>
+ 
+</pre>
+        </div>
+    </section>
+    <section id="about">
+        <h2>À propos de moi</h2>
+        <div class="about-content">
+            <img src="./pictures/profil.jpeg" alt="Photo de profil">
+            <div class="content">
+                <p><em>Etudiant en première année de Licence Informatique.Originaire du Sénégal,Mon intérêt pour
+                        l'informatique a commencé tôt,et je me <br>
+                        concentre maintenant sur le développement web.Mon objectif est de maîtriser les technologies
+                        front-end et back-end pour pouvoir créer <br>
+                        des applications web complètes et innovantes.</em><br>
+                </p>
+                <div class="skills">
+                    <h3> Mes Compétences</h3>
+                    <div class="skill">
+                        <span class="variable"><label>HTML</label></span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span class="variable"><label>CSS</label></span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span class="variable"><label>JavaScript</label></span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 5%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span class="variable"><label>Python</label></span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 5%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span class="variable"><label>SQL</label></span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 5%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span class="variable"><label>Git</label></span>
+                        <div class="skill-bar">
+                            <div class="skill-fill" style="width: 5%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h3>Informations académiques</h3>
+        <ul>
+            <li>Filière: Génie logiciel et administration réseau</li>
+            <li>Université: Ecole supérieure de Technologie et de Management (ESTM)</li>
+            <li>Année d'étude: 2025-2026 </li>
+        </ul>
+    </section>
+
+    </section>
+    <section class="projects" id="projets">
+        <fieldset>
+            <legend>
+                <h2>Mes projets et réalisations</h2>
+            </legend>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="./pictures/domaineexpansion.png" alt="domaine d'expansion">
+                    <div class="content">
+                        <span class="property">06-Cours:CSS</span>
+                        <p>Sixiéme projet du cours d'introduction au CSS. Création d'une page web simple avec les
+                            balises de base.</p>
+                        <div class="tech-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <a href="https://ndaomandiaye78-code.github.io/ndaomandiaye4-github.io/" class="btn">Voir le
+                            projet</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="./pictures/universite.png" alt="universités">
+                    <div class="content">
+                        <span class="property"> 08-application - Structure et Navigation</span>
+                        <p>Développement d'une page avec une structure organisée et une navigation entre différentes
+                            sections.</p>
+                        <div class="tech-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <a href="https://ndaomandiaye78-code.github.io/ndaomandiaye1.github.io/" class="btn">Voir le
+                            projet</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="./pictures/Capture d'écran 2026-03-25 114603.png" alt="stade">
+                    <div class="content">
+                        <span class="property">04-COURS - Multimédia et Localisation</span>
+                        <p>Intégration d'éléments multimédias (audio, vidéo) et création d'une page de localisation.</p>
+                        <div class="tech-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <a href="https://ndaomandiaye78-code.github.io/ndaomandiaye8.github.io/" class="btn">Voir le
+                            projet</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="./pictures/venteproduits.png" alt="vente de produits">
+                    <div class="content">
+                        <span class="property"> 05 - Mise en page avancée</span>
+                        <p>Utilisation de CSS pour créer des mises en page complexes et responsives.</p>
+                        <div class="tech-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <a href="https://ndaomandiaye78-code.github.io/ndaomandiaye5.github.io/" class="btn">Voir le
+                            projet</a>
+                    </div>
+                </div>
+            </div>
+        </fieldset>
+    </section>
+    <section id="video-resource">
+        <fieldset>
+            <legend>
+                <h2>Ressource Vidéo</h2>
+            </legend>
+            <div class="video-content">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/DV6WOq638rA?si=w9l9PluSUcXV6g1G"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <p><em>Découvrez cette vidéo incontournable sur le développement web, qui couvre les bases du HTML, CSS
+                        et
+                        JavaScript. Parfait pour les débutants souhaitant se lancer dans le monde du développement
+                        web.</em>
+                </p>
+
+            </div>
+        </fieldset>
+
+    </section>
+
+    <section id="timeline">
+        <legend>
+            <h2>Mon parcours</h2>
+        </legend>
+        <div class="timeline-item">
+            <span class="variable">2023</span> - <span class="property">Brevet de fin d'étude moyenne</span>
+        </div>
+        <div class="timeline-item">
+            <span class="variable">2024</span> - <span class="property">Baccalauréat</span>
+        </div>
+        <div class="timeline-item">
+            <span class="variable">2025-2026</span> - <span class="property">Licence 1 Informatique en cours...
+        </div>
+    </section>
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+        <div class="contact-content">
+            <form>
+                <div class="form-group">
+                    <label for="name">Nom</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Sujet</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Choisissez un sujet</option>
+                        <option value="collaboration">Collaboration</option>
+                        <option value="emploi">Offre d'emploi</option>
+                        <option value="question">Question générale</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit">Envoyer</button>
+            </form>
+            <div class="contact-info">
+                <h3>Mes coordonnées</h3>
+                <div class="contact-links">
+                    <a href="mailto:ndaomandiaye78@gmail.com" target="_blank">
+                        <img src="./pictures/mail.jpg" alt="gmail" width="50">
+                    </a>
+                    <a href="https://linkedin.com/in/mamadou-ndao-0062223b6" target="_blank">
+                        <img src="./pictures/linkdin.jpg" alt="linkedin" width="50">
+                    </a>
+                    <a href="https://github.com/ndaomandiaye78-code" target="_blank">
+                        <img src="./pictures/github.jpg" alt="github" width="50">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <span class="keyword">Mandiaye Ndao -- 2026</span><br>
+        <a href="https://github.com/ndaomandiaye78-code" target="_blank">GitHub</a> | <a
+            href="https://linkedin.com/in/mamadou-ndao-0062223b6" target="_blank">LinkedIn</a> <br>
+        <a href="#hero">back to top</a>
+    </footer>
+    <a href="#hero" class="back-to-top">↑</a>
+
+
+
+</body>
+
+</html>
